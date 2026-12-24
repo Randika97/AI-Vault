@@ -1,0 +1,24 @@
+{
+  "vault_name": "AI Journey Vault",
+  "categories": [
+    {"id": "ai-coding-agents", "name": "AI Coding Agents", "color": "#4F8BFF", "description": "Autonomous coding assistants, IDE agents, CLI agents, and app builders that can plan, write, and ship code."},
+    {"id": "skills-prompts", "name": "Skills & Agent Frameworks", "color": "#9B7BFF", "description": "Agent skills, prompt libraries, system prompts, context-engineering resources, MCP servers, and frameworks for building agents."},
+    {"id": "dev-tools", "name": "Developer Tools & CLIs", "color": "#22C7A9", "description": "GitHub repos, command-line tools, libraries, templates, and utilities that make development faster."},
+    {"id": "productivity", "name": "Productivity & Knowledge", "color": "#F5B84B", "description": "Note-taking, personal knowledge management, task management, reading, and second-brain tools."},
+    {"id": "automation", "name": "Automation & Workflows", "color": "#FF8A5B", "description": "Workflow builders, browser automation, integrations, and tools that connect apps and remove repetitive work."},
+    {"id": "design-frontend", "name": "Design & Frontend", "color": "#F06AA6", "description": "UI kits, component libraries, design tools, website builders, animation, and frontend inspiration."},
+    {"id": "ai-apps-media", "name": "AI Apps & Media", "color": "#F25F5C", "description": "General AI assistants and tools for writing, images, video, audio, presentations, and everyday tasks."},
+    {"id": "research-data", "name": "Research, Data & RAG", "color": "#3FB6E8", "description": "Search, scraping, datasets, knowledge bases, retrieval, analytics, and research assistants."},
+    {"id": "opensource-selfhost", "name": "Open Source & Self-Hosted", "color": "#7BC96F", "description": "Awesome lists, open-source alternatives, self-hosted apps, infrastructure, and homelab resources."},
+    {"id": "rust-world", "name": "Rust World", "color": "#DE5B33", "description": "Tools, CLIs, agents, apps, and infrastructure built with Rust, organized into dedicated subcategories."},
+    {"id": "rust-cli-tools", "name": "Rust CLIs & Terminal Tools", "parent": "rust-world", "color": "#E8744A", "description": "Fast command-line utilities, TUI apps, shells, and terminal replacements written in Rust."},
+    {"id": "rust-ai-agents", "name": "Rust AI & Agents", "parent": "rust-world", "color": "#F08C55", "description": "AI agents, LLM runtimes, inference engines, and MCP servers built in Rust."},
+    {"id": "rust-dev-tools", "name": "Rust Dev Tools & Frameworks", "parent": "rust-world", "color": "#D9643A", "description": "Compilers, bundlers, linters, web frameworks, and developer tooling built in Rust."},
+    {"id": "rust-systems-infra", "name": "Rust Systems & Infrastructure", "parent": "rust-world", "color": "#C9522B", "description": "Databases, proxies, networking, containers, OS utilities, and self-hosted services in Rust."},
+    {"id": "rust-apps-gui", "name": "Rust Apps & GUI", "parent": "rust-world", "color": "#F4A261", "description": "Desktop apps, editors, browsers, and GUI toolkits written in Rust."},
+    {"id": "rust-unsorted", "name": "Rust Unsorted / To Review", "parent": "rust-world", "color": "#B87A62", "description": "New Rust tools waiting to be placed in a Rust World subcategory."},
+    {"id": "unsorted", "name": "Unsorted / To Review", "color": "#9AA4B2", "description": "New links waiting for enough context to be classified. Move them to a real category during review."}
+  ],
+  "tool_types": ["repo", "site", "app", "skill", "prompt", "plugin", "article", "video", "other"],
+  "statuses": ["inbox", "reviewed", "active", "archived"]
+}

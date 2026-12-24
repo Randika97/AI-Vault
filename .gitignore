@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Obsidian per-device state
+AI-Journey-Vault/.obsidian/workspace.json
+AI-Journey-Vault/.obsidian/workspace-mobile.json
+AI-Journey-Vault/.obsidian/cache
+
+# OS / editor
+.DS_Store
+Thumbs.db

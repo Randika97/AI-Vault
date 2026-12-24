@@ -1,0 +1,149 @@
+{
+  "collapse-filter": false,
+  "search": "path:\"Home\" OR path:\"01 Tools\" OR path:\"02 Categories\" OR path:\"03 Sources\"",
+  "showTags": false,
+  "showAttachments": true,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Home\"",
+      "color": {
+        "a": 1,
+        "rgb": 16103499
+      }
+    },
+    {
+      "query": "tag:#category/ai-coding-agents",
+      "color": {
+        "a": 1,
+        "rgb": 5213183
+      }
+    },
+    {
+      "query": "tag:#category/skills-prompts",
+      "color": {
+        "a": 1,
+        "rgb": 10189823
+      }
+    },
+    {
+      "query": "tag:#category/dev-tools",
+      "color": {
+        "a": 1,
+        "rgb": 2279337
+      }
+    },
+    {
+      "query": "tag:#category/productivity",
+      "color": {
+        "a": 1,
+        "rgb": 16103499
+      }
+    },
+    {
+      "query": "tag:#category/automation",
+      "color": {
+        "a": 1,
+        "rgb": 16747099
+      }
+    },
+    {
+      "query": "tag:#category/design-frontend",
+      "color": {
+        "a": 1,
+        "rgb": 15755942
+      }
+    },
+    {
+      "query": "tag:#category/ai-apps-media",
+      "color": {
+        "a": 1,
+        "rgb": 15884124
+      }
+    },
+    {
+      "query": "tag:#category/research-data",
+      "color": {
+        "a": 1,
+        "rgb": 4175592
+      }
+    },
+    {
+      "query": "tag:#category/opensource-selfhost",
+      "color": {
+        "a": 1,
+        "rgb": 8112495
+      }
+    },
+    {
+      "query": "tag:#category/rust-world",
+      "color": {
+        "a": 1,
+        "rgb": 14572339
+      }
+    },
+    {
+      "query": "tag:#category/rust-cli-tools",
+      "color": {
+        "a": 1,
+        "rgb": 15234122
+      }
+    },
+    {
+      "query": "tag:#category/rust-ai-agents",
+      "color": {
+        "a": 1,
+        "rgb": 15764565
+      }
+    },
+    {
+      "query": "tag:#category/rust-dev-tools",
+      "color": {
+        "a": 1,
+        "rgb": 14246970
+      }
+    },
+    {
+      "query": "tag:#category/rust-systems-infra",
+      "color": {
+        "a": 1,
+        "rgb": 13193771
+      }
+    },
+    {
+      "query": "tag:#category/rust-apps-gui",
+      "color": {
+        "a": 1,
+        "rgb": 16032353
+      }
+    },
+    {
+      "query": "tag:#category/rust-unsorted",
+      "color": {
+        "a": 1,
+        "rgb": 12089954
+      }
+    },
+    {
+      "query": "tag:#category/unsorted",
+      "color": {
+        "a": 1,
+        "rgb": 10134706
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.323285143032913,
+  "repelStrength": 10.2796528447445,
+  "linkStrength": 0.840049215625961,
+  "linkDistance": 303,
+  "scale": 0.6419479163601852,
+  "close": false
+}

@@ -1,0 +1,58 @@
+---
+description: How to turn any link the user shares (reel, video, post, repo, site) into detailed AI Journey vault notes
+alwaysApply: true
+---
+
+# Processing links into the AI Journey vault
+
+When the user shares links (in chat or in `AI-Journey-Vault/00 Inbox/Inbox.md`), every tool gets a **detailed** note, never just a one-line description. Use `scripts/journey.py`; never hand-edit text between `<!-- ...:start -->` / `<!-- ...:end -->` markers except through the script.
+
+## Per link
+
+1. **Research it.** For a GitHub repo, read the README (`https://raw.githubusercontent.com/<owner>/<repo>/HEAD/README.md`; check for an English variant). For a reel/video/post, identify every tool it mentions, then research each tool's repo or site.
+2. **Skip duplicates.** Run `python scripts/journey.py list`; if the tool exists, attach the new source with `update --source-url` instead of adding it again.
+3. **Pick the category** from `AI-Journey-Vault/_System/taxonomy.json` by what the tool actually is (read the README first; don't guess from the name).
+   - For tools built in Rust (or whenever the user asks to add to **Rust World**), file them under the matching **Rust World** subcategory (`rust-cli-tools`, `rust-ai-agents`, `rust-dev-tools`, `rust-systems-infra`, `rust-apps-gui`, or `rust-unsorted`).
+4. **Write the body** to a scratch file outside the vault, using this exact layout:
+
+```markdown
+# <Name>
+
+> [!summary] <one sentence: what it is and what it does>
+
+## What it does
+- <how it works, main features, key commands>
+
+## Best for
+- <concrete use cases>
+
+## Quick start
+<real install + first-run commands from the docs>
+
+## Things to know
+- <requirements, caveats, license/maintenance status, where it was found>
+
+## Repo facts
+<!-- repo-facts:start -->
+_Not fetched yet._
+<!-- repo-facts:end -->
+
+## Links
+- GitHub: ... / Site: ... / Docs: ...
+
+## Related
+- Category: [[<category note name>]]
+- See also: [[<related tool>]]
+```
+
+Omit `## Repo facts` for non-GitHub tools.
+
+5. **Create the note** in one step:
+
+```powershell
+python scripts\journey.py add --name "<Name>" --url "<main url>" --repo "<owner/repo>" --category "<category>" --tool-type repo --status reviewed --description "<one sentence>" --tags "a,b" --body-file "<scratch file>" --source-url "<reel/post link>" --source-name "<short source title>"
+```
+
+`--source-url` creates (or reuses) a note in `03 Sources`, one per source link. Leave it out only when the user gave the tool link directly, and say so under "Things to know".
+
+6. **Finish:** `python scripts\journey.py fetch --all` (GitHub facts; if rate limited, tell the user to rerun it later), then `python scripts\journey.py validate` and `python scripts\journey.py todo`. Report what was added, its category, and anything still missing.
